@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "MFA Support",
+    "id": "7eae616b-3da8-4a3b-bf77-dc0735d23d33",
+    "version": "1.0.0.6",
+    "includeClientSideAssets": true,
+    "webApiPermissionRequests": [{"resource":"MFA Support API","scope":"access_as_user"}],
+    "skipFeatureDeployment": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Anmeldemethoden verwalten"
+      },
+      "longDescription": {
+        "default": "Anmeldemethoden verwalten"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "mfa-support Feature",
+        "description": "The feature that activates elements of the mfa-support solution.",
+        "id": "b8b6520e-135c-4e35-b386-9bee1739a5e9",
+        "version": "1.0.0.6"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/mfa-support.sppkg"
+  }
+}

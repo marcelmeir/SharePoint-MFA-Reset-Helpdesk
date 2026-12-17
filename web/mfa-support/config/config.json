@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "mfa-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/mfa/MfaWebPart.js",
+          "manifest": "./src/webparts/mfa/MfaWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MfaWebPartStrings": "lib/webparts/mfa/loc/{locale}.js"
+  }
+}
