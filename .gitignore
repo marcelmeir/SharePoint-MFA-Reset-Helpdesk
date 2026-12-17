@@ -20,3 +20,4 @@ coverage/
 jest-output/
 sharepoint/solution/
 web/mfa-support/sharepoint/solution/
+web/*/sharepoint/solution/

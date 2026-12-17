@@ -287,7 +287,7 @@ export default function Support({
       <div className={styles.hero}>
         <Icon iconName="Shield" aria-hidden="true" />
         <div>
-          <h2>MFA Support</h2>
+          <h2>SharePoint Webpart für First Level Support, um Multifaktor zurückzusetzen</h2>
           <p>Anmeldemethoden verwalten und Zugänge wiederherstellen</p>
         </div>
       </div>

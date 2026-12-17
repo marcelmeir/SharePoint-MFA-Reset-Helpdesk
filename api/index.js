@@ -167,7 +167,7 @@ async function handle(req) {
               await g("/groups/" + id + "?$select=displayName")
             ).displayName;
           } catch {
-            names[k] = "Name nicht verfügbar";
+            names[k] = "";
           }
         }),
       );

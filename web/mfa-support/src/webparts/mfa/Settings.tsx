@@ -69,7 +69,7 @@ export default function Settings({
             value={entries[k]}
             description={
               entries[k] === data.groups[k]
-                ? data.names[k]
+                ? data.names[k] || "Name nicht verfügbar"
                 : "Neue ID – Prüfung beim Speichern"
             }
             disabled={busy}

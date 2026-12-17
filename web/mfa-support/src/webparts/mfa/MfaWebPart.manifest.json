@@ -18,11 +18,11 @@
   "preconfiguredEntries": [{
     "groupId": "5c03119e-3074-46fd-976b-c60198311f70", // Advanced
     "group": { "default": "Advanced" },
-    "title": { "default": "MFA Support" },
+    "title": { "default": "SharePoint Webpart für First Level Support, um Multifaktor zurückzusetzen" },
     "description": { "default": "Anmeldemethoden verwalten" },
     "officeFabricIconFontName": "Permissions",
     "properties": {
-      "description": "MFA Support"
+      "description": "SharePoint Webpart für First Level Support, um Multifaktor zurückzusetzen"
     }
   }]
 }

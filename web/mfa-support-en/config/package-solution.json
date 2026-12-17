@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "SharePoint Web Part for First-Level Support to Reset Multifactor Authentication",
+    "id": "2fe0f165-483f-461d-91fb-daa1dbd3d11e",
+    "version": "1.0.0.7",
+    "includeClientSideAssets": true,
+    "webApiPermissionRequests": [{"resource":"MFA Support API","scope":"access_as_user"}],
+    "skipFeatureDeployment": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Manage authentication methods"
+      },
+      "longDescription": {
+        "default": "Manage authentication methods"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "mfa-support Feature",
+        "description": "The feature that activates elements of the mfa-support solution.",
+        "id": "c8517e8e-ae59-4cc9-8f9e-475358f19fc7",
+        "version": "1.0.0.7"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/mfa-support-en.sppkg"
+  }
+}

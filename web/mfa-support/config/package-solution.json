@@ -1,9 +1,9 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
   "solution": {
-    "name": "MFA Support",
+    "name": "SharePoint Webpart für First Level Support, um Multifaktor zurückzusetzen",
     "id": "7eae616b-3da8-4a3b-bf77-dc0735d23d33",
-    "version": "1.0.0.6",
+    "version": "1.0.0.7",
     "includeClientSideAssets": true,
     "webApiPermissionRequests": [{"resource":"MFA Support API","scope":"access_as_user"}],
     "skipFeatureDeployment": false,
@@ -30,7 +30,7 @@
         "title": "mfa-support Feature",
         "description": "The feature that activates elements of the mfa-support solution.",
         "id": "b8b6520e-135c-4e35-b386-9bee1739a5e9",
-        "version": "1.0.0.6"
+        "version": "1.0.0.7"
       }
     ]
   },

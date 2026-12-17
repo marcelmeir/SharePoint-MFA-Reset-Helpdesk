@@ -7,7 +7,7 @@ const valid = {
   verified: true,
   action: "delete",
   keys: ["one"],
-  reason: "Verlust",
+  reason: "Lost device",
 };
 test("short prefix rejected", () => assert.throws(() => query(" ab ")));
 test("bounded server query and OData escaping", () => {
